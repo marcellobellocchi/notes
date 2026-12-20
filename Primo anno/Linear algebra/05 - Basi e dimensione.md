@@ -40,6 +40,7 @@ Il fatto che si possa scrivere in almeno un modo è il "genera", il fatto che il
 >[!info]+ Definizione
 > Se $B=\langle\vec\beta_1,\dots,\vec\beta_n\rangle$ è una base e $\vec v=c_1\vec\beta_1+\dots+c_n\vec\beta_n$, la rappresentazione di $\vec v$ rispetto a $B$ è la colonna dei coefficienti
 > $$\operatorname{Rep}_B(\vec v)=\begin{pmatrix}c_1\\c_2\\\vdots\\c_n\end{pmatrix}_B$$
+>
 > e i $c_i$ si chiamano coordinate di $\vec v$ rispetto a $B$.
 
 Per il teorema di sopra le coordinate sono uniche.
@@ -47,11 +48,13 @@ Per il teorema di sopra le coordinate sono uniche.
 >[!example]+ Esempio
 > $B=\left\langle\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\rangle$ e $\vec v=\begin{pmatrix}3\\1\end{pmatrix}$. Da $c_1+c_2=3$ e $c_1-c_2=1$ viene $c_1=2$ e $c_2=1$, quindi
 > $$\operatorname{Rep}_B(\vec v)=\begin{pmatrix}2\\1\end{pmatrix}_B$$
+>
 > Rispetto alla base canonica invece le coordinate sono $(3,1)$: in $\mathbb R^n$ con la base canonica le coordinate di un vettore sono le sue componenti.
 
 >[!example]+ Esempio con i polinomi
 > $B=\langle 1,\ 1+x,\ 1+x+x^2\rangle$ e $p(x)=3+2x+x^2$.
 > $$c_1+c_2(1+x)+c_3(1+x+x^2)=(c_1+c_2+c_3)+(c_2+c_3)x+c_3x^2$$
+>
 > Confrontando con $p$: $c_3=1$, $c_2+c_3=2$ quindi $c_2=1$, e $c_1+c_2+c_3=3$ quindi $c_1=1$. Allora $\operatorname{Rep}_B(p)=(1,1,1)$.
 
 Una domanda uscita all'esame: se $\vec w\neq\vec 0$, cosa si può dire dei suoi coefficienti rispetto a una base? Che almeno uno è diverso da zero (se fossero tutti zero, $\vec w$ sarebbe il vettore nullo). Non è vero che sono tutti uguali, né che il numero di coefficienti non nulli è lo stesso per tutti i vettori.
@@ -90,6 +93,7 @@ Il quarto punto è comodo: se ho il numero giusto di vettori basta controllare u
 >[!example]+ Dimensione di un sottospazio
 > $W=\{(x,y,z,w)\in\mathbb R^4\mid x+y=0,\ z-w=0\}$. Risolvendo, $x=-y$ e $z=w$ con $y$ e $w$ libere:
 > $$W=\left\{y\begin{pmatrix}-1\\1\\0\\0\end{pmatrix}+w\begin{pmatrix}0\\0\\1\\1\end{pmatrix}\right\}$$
+>
 > I due vettori sono indipendenti, quindi formano una base e $\dim W=2$.
 
 In generale, la dimensione dello spazio delle soluzioni di un sistema omogeneo è il numero di variabili libere.

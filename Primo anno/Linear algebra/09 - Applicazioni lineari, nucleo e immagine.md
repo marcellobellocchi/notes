@@ -13,6 +13,7 @@ Se dalla definizione di isomorfismo si toglie la richiesta che la funzione sia b
 >[!info]+ Definizione
 > Una funzione $h:V\to W$ tra spazi vettoriali è un'applicazione lineare (o omomorfismo, *linear map*) se
 > $$h(\vec v_1+\vec v_2)=h(\vec v_1)+h(\vec v_2)\qquad\text{e}\qquad h(r\vec v)=r\,h(\vec v)$$
+>
 > o, detto in una volta sola, $h(c_1\vec v_1+c_2\vec v_2)=c_1h(\vec v_1)+c_2h(\vec v_2)$.
 
 Un'applicazione lineare da uno spazio in sé stesso, $t:V\to V$, si chiama trasformazione lineare.
@@ -48,6 +49,7 @@ Le applicazioni lineari da $V$ a $W$ formano a loro volta uno spazio vettoriale,
 >[!info]+ Definizione
 > L'immagine (*range space*) di $h:V\to W$ è
 > $$\mathcal R(h)=\{h(\vec v)\mid\vec v\in V\}$$
+>
 > È un sottospazio del codominio $W$, e la sua dimensione si chiama rango di $h$.
 
 Si scrive anche $h(V)$ o $\operatorname{Im}h$. Più in generale l'immagine di un qualsiasi sottospazio del dominio è un sottospazio del codominio.
@@ -59,6 +61,7 @@ Per calcolarla: se $\langle\vec\beta_1,\dots,\vec\beta_n\rangle$ è una base di 
 >[!info]+ Definizione
 > Il nucleo (*null space* o *kernel*) di $h:V\to W$ è l'insieme dei vettori che vanno in zero:
 > $$\mathcal N(h)=\ker h=\{\vec v\in V\mid h(\vec v)=\vec 0\}$$
+>
 > È un sottospazio del dominio $V$, e la sua dimensione si chiama nullità di $h$.
 
 ![[Linear algebra - nucleo e immagine.svg]]
@@ -74,6 +77,7 @@ Se $h(\vec x)=A\vec x$, il nucleo è l'insieme delle soluzioni di $A\vec x=\vec 
 >[!tip]+ Teorema (rango più nullità)
 > Per ogni applicazione lineare $h:V\to W$
 > $$\operatorname{rank}(h)+\operatorname{nullity}(h)=\dim V$$
+>
 > cioè $\dim\mathcal R(h)+\dim\mathcal N(h)$ è uguale alla dimensione del dominio.
 
 >[!example]+ Esempio

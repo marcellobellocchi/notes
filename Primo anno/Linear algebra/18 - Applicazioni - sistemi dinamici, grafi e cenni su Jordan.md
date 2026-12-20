@@ -16,6 +16,7 @@ $$\vec x(n+1)=A\,\vec x(n)$$
 
 Facendo qualche passo:
 $$\vec x(1)=A\vec x(0),\quad\vec x(2)=A\vec x(1)=A^2\vec x(0),\quad\dots\quad\vec x(n)=A^n\vec x(0)$$
+
 quindi l'evoluzione del sistema dipende dalle potenze di $A$, e il comportamento dopo tanti passi dipende dai suoi autovalori.
 
 All'esame la domanda era quale frase descrive il legame tra sistemi dinamici lineari e operazioni tra matrici. La risposta giusta è proprio questa: iterare $\vec x(n+1)=A\vec x(n)$ vuol dire applicare $A$ più volte, quindi $\vec x(n)=A^n\vec x(0)$ e il comportamento a lungo termine dipende dalle potenze di $A$. Le altre due parlavano di somme di matrici ($\vec x(n)=\vec x(n-1)+A$, oppure $A+A^2+\dots+A^n$), ma l'operazione che conta è il prodotto.
@@ -34,8 +35,10 @@ Da qui si legge il comportamento:
 >[!example]+ Fibonacci
 > $F_{n+1}=F_n+F_{n-1}$ si scrive
 > $$\begin{pmatrix}F_{n+1}\\F_n\end{pmatrix}=\begin{pmatrix}1&1\\1&0\end{pmatrix}\begin{pmatrix}F_n\\F_{n-1}\end{pmatrix}$$
+>
 > Il polinomio caratteristico è $\lambda^2-\lambda-1$, con radici $\varphi=\frac{1+\sqrt5}{2}\approx1.618$ e $\psi=\frac{1-\sqrt5}{2}\approx-0.618$. Diagonalizzando si arriva alla formula
 > $$F_n=\frac{\varphi^n-\psi^n}{\sqrt5}$$
+>
 > e siccome $|\psi|<1$, per $n$ grande $F_n$ cresce come $\varphi^n$.
 
 ### Catene di Markov
@@ -59,6 +62,7 @@ Due fatti:
 >[!example]+ Il triangolo
 > Il grafo con tre vertici tutti collegati ha matrice
 > $$A=\begin{pmatrix}0&1&1\\1&0&1\\1&1&0\end{pmatrix}$$
+>
 > e autovalori $2,-1,-1$. Si vede che gli autovalori di una matrice di adiacenza non sono per forza distinti, e nemmeno tutti positivi (la traccia è 0, quindi se non sono tutti nulli qualcuno è negativo).
 
 Era una domanda dell'esame: per un grafo non orientato gli autovalori della matrice di adiacenza sono tutti reali. Non sono sempre distinti, e non sono sempre non negativi.
@@ -69,12 +73,15 @@ La forma di Jordan è nella sezione Five.IV, quindi fuori dal programma fino al 
 
 Non tutte le matrici sono diagonalizzabili (vedi le molteplicità in [[17 - Autovalori e autovettori]]). La forma di Jordan è quello che si riesce a ottenere in generale: ogni matrice (sui complessi) è simile a una matrice di Jordan,
 $$A=PJP^{-1}$$
+
 dove $J$ è fatta di blocchi sulla diagonale, e ogni blocco ha un autovalore sulla diagonale e degli 1 subito sopra:
 $$J_2(\lambda)=\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix},\qquad J_3(\lambda)=\begin{pmatrix}\lambda&1&0\\0&\lambda&1\\0&0&\lambda\end{pmatrix}$$
+
 Una matrice è diagonalizzabile se e solo se tutti i suoi blocchi sono $1\times1$.
 
 Come con la diagonalizzazione, $A^n=PJ^nP^{-1}$. La differenza è che le potenze di un blocco contengono dei fattori polinomiali in $n$:
 $$\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix}^n=\begin{pmatrix}\lambda^n&n\lambda^{n-1}\\0&\lambda^n\end{pmatrix}$$
+
 Quindi nel sistema dinamico compaiono termini come $n\lambda^{n-1}$. La crescita o la decrescita dipendono ancora da $|\lambda|$, ma con in più questi fattori polinomiali (per esempio con $|\lambda|=1$ si può avere una crescita lineare invece di un sistema stabile).
 
 La domanda dell'esame: la frase giusta era che se $A=PJP^{-1}$ allora $A^n=PJ^nP^{-1}$, e le potenze dei blocchi di Jordan portano fattori polinomiali in $n$ che influenzano il comportamento a lungo termine. Le altre due erano sbagliate: Jordan non elimina la crescita esponenziale (i $\lambda^n$ restano), e non rende tutte le matrici uguali a diagonali con autovettori perpendicolari.

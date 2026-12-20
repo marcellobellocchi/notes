@@ -28,6 +28,7 @@ La somma $\vec u+\vec v$ si disegna mettendo le frecce una dopo l'altra (regola 
 >[!info]+ Rette e piani in forma parametrica
 > La retta che passa per il punto $\vec p$ con direzione $\vec v\neq\vec 0$ è
 > $$\{\vec p + t\vec v \mid t\in\mathbb R\}$$
+>
 > Il piano che passa per $\vec p$ e contiene le direzioni $\vec v_1,\vec v_2$ (non parallele) è
 > $$\{\vec p + t\vec v_1 + s\vec v_2 \mid t,s\in\mathbb R\}$$
 
@@ -42,6 +43,7 @@ Sono esattamente le forme che escono fuori quando si risolve un sistema lineare 
 >[!info]+ Definizione
 > La lunghezza (o norma) di un vettore $\vec v\in\mathbb R^n$ è
 > $$|\vec v| = \sqrt{v_1^2+v_2^2+\dots+v_n^2}$$
+>
 > cioè il teorema di Pitagora esteso a $n$ componenti. Si scrive anche $\|\vec v\|$.
 
 >[!info]+ Definizione
@@ -61,6 +63,7 @@ Occhio ai nomi: il prodotto *per* uno scalare ($r\vec v$) dà un vettore, il pro
 >[!tip]+ Teorema (disuguaglianza triangolare)
 > Per ogni $\vec u,\vec v\in\mathbb R^n$
 > $$|\vec u+\vec v|\le|\vec u|+|\vec v|$$
+>
 > e vale l'uguaglianza solo se uno dei due vettori è un multiplo non negativo dell'altro.
 
 In pratica dice che la strada più corta tra due punti è quella dritta.
@@ -68,6 +71,7 @@ In pratica dice che la strada più corta tra due punti è quella dritta.
 >[!tip]+ Corollario (Cauchy-Schwarz)
 > Per ogni $\vec u,\vec v\in\mathbb R^n$
 > $$|\vec u\cdot\vec v|\le|\vec u|\,|\vec v|$$
+>
 > con l'uguaglianza solo se uno dei due è multiplo dell'altro.
 
 Cauchy-Schwarz serve a garantire che $\frac{\vec u\cdot\vec v}{|\vec u||\vec v|}$ stia sempre tra $-1$ e $1$, così la definizione di angolo qui sotto ha senso.
@@ -77,6 +81,7 @@ Cauchy-Schwarz serve a garantire che $\frac{\vec u\cdot\vec v}{|\vec u||\vec v|}
 >[!info]+ Definizione
 > L'angolo tra due vettori non nulli $\vec u,\vec v\in\mathbb R^n$ è
 > $$\theta=\arccos\left(\frac{\vec u\cdot\vec v}{|\vec u|\,|\vec v|}\right)$$
+>
 > (se uno dei due è il vettore nullo si prende per convenzione l'angolo retto).
 
 Da qui segue che due vettori sono perpendicolari (ortogonali) se e solo se il loro prodotto scalare è 0, e sono paralleli con lo stesso verso se il prodotto scalare è uguale al prodotto delle lunghezze. Più in generale, se il prodotto scalare è positivo l'angolo è acuto, se è negativo è ottuso.

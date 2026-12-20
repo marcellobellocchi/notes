@@ -41,6 +41,7 @@ Questo serve soprattutto per dimostrare che due matrici **non** sono simili: bas
 >[!tip]+ Proposizione
 > Se $\hat T=PTP^{-1}$, allora per ogni intero $k\ge1$
 > $$\hat T^k=PT^kP^{-1}$$
+>
 > cioè le potenze di matrici simili sono simili (con la stessa $P$). Lo stesso vale per i polinomi, $f(\hat T)=Pf(T)P^{-1}$, e per l'inversa se $T$ è invertibile.
 
 >[!abstract]- Dimostrazione
@@ -60,6 +61,7 @@ Le matrici diagonali sono le più comode: autovalori e determinante si leggono s
 >[!tip]+ Lemma
 > $t$ è diagonalizzabile se e solo se esistono una base $\langle\vec\beta_1,\dots,\vec\beta_n\rangle$ e dei numeri $\lambda_1,\dots,\lambda_n$ tali che
 > $$t(\vec\beta_i)=\lambda_i\vec\beta_i\quad\text{per ogni }i$$
+>
 > e in quel caso la matrice rispetto a questa base è $\operatorname{diag}(\lambda_1,\dots,\lambda_n)$.
 
 >[!abstract]- Dimostrazione
@@ -69,6 +71,7 @@ In altre parole una matrice è diagonalizzabile se e solo se c'è una base fatta
 
 Scritto con le matrici: se $\vec v_1,\dots,\vec v_n$ sono autovettori indipendenti di $A$ con autovalori $\lambda_1,\dots,\lambda_n$, e $P$ è la matrice che li ha come colonne, allora
 $$P^{-1}AP=D=\begin{pmatrix}\lambda_1&&\\&\ddots&\\&&\lambda_n\end{pmatrix}\qquad\text{cioè}\qquad A=PDP^{-1}$$
+
 con gli autovalori in $D$ nello stesso ordine degli autovettori in $P$.
 
 >[!example]+ Esempio
@@ -92,6 +95,7 @@ Il motivo per cui ci interessa diagonalizzare è questo:
 >[!example]+ Esempio
 > Con la $T$ di prima, $P=P^{-1}=\begin{pmatrix}1&1\\0&-1\end{pmatrix}$ e $D=\operatorname{diag}(3,1)$:
 > $$T^n=\begin{pmatrix}1&1\\0&-1\end{pmatrix}\begin{pmatrix}3^n&0\\0&1\end{pmatrix}\begin{pmatrix}1&1\\0&-1\end{pmatrix}=\begin{pmatrix}3^n&3^n-1\\0&1\end{pmatrix}$$
+>
 > Con $n=1$ torna proprio $T$.
 
 È quello che serve per i sistemi dinamici $\vec x(n+1)=A\vec x(n)$, vedi [[18 - Applicazioni - sistemi dinamici, grafi e cenni su Jordan]].

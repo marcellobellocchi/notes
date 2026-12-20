@@ -51,6 +51,7 @@ Se $D$ è la base canonica il secondo passaggio non serve, perché le coordinate
 >[!example]+ Esempio con le basi canoniche
 > $h(x,y)=(x+2y,\ 3x-y)$. Si ha $h(\vec e_1)=(1,3)$ e $h(\vec e_2)=(2,-1)$, quindi
 > $$M_{\mathcal E,\mathcal E}(h)=\begin{pmatrix}1&2\\3&-1\end{pmatrix}$$
+>
 > Con le basi canoniche si fa prima: le righe della matrice sono i coefficienti delle formule.
 
 >[!example]+ Esempio con il codominio in un'altra base
@@ -60,12 +61,14 @@ Se $D$ è la base canonica il secondo passaggio non serve, perché le coordinate
 >
 > $f(\vec e_2)=(0,3)$: $b=0$ e $4a=3$, quindi $a=\frac34$. La seconda colonna è $(\frac34,0)$.
 > $$M_{\mathcal E,D}(f)=\begin{pmatrix}1&\frac34\\-1&0\end{pmatrix}$$
+>
 > Per controllare: $1\cdot(0,4)-1\cdot(1,4)=(-1,0)$, che è proprio $f(\vec e_1)$.
 
 >[!example]+ Esempio con il dominio in un'altra base
 > $h(x,y)=(x+y,\ x-y)$, con $B=\left\langle\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\rangle$ nel dominio e la base canonica nel codominio.
 > $h(1,1)=(2,0)$ e $h(1,-1)=(0,2)$, quindi
 > $$M_{B,\mathcal E}(h)=\begin{pmatrix}2&0\\0&2\end{pmatrix}$$
+>
 > Per esempio $\vec v=(3,1)$ ha coordinate $(2,1)$ rispetto a $B$ (calcolate in [[05 - Basi e dimensione]]), e la matrice per $(2,1)$ dà $(4,2)$, che è proprio $h(3,1)$.
 >
 > Rispetto alle basi canoniche la stessa $h$ avrebbe matrice $\begin{pmatrix}1&1\\1&-1\end{pmatrix}$: cambiando base cambia la matrice, anche se l'applicazione è la stessa.
@@ -78,6 +81,7 @@ Se $D$ è la base canonica il secondo passaggio non serve, perché le coordinate
 
 Negli esercizi d'esame spesso si fa il contrario: è data la matrice e bisogna capire chi è $f$. Il ragionamento è lo stesso letto al contrario: la colonna $j$ contiene le coordinate di $f(\vec\beta_j)$ rispetto a $D$, quindi
 $$f(\vec\beta_j)=m_{1,j}\vec\delta_1+m_{2,j}\vec\delta_2+\dots+m_{m,j}\vec\delta_m$$
+
 e poi per linearità $f(c_1\vec\beta_1+\dots+c_n\vec\beta_n)=c_1f(\vec\beta_1)+\dots+c_nf(\vec\beta_n)$.
 
 >[!example]+ Esempio (dall'esame di gennaio)
@@ -85,14 +89,17 @@ e poi per linearità $f(c_1\vec\beta_1+\dots+c_n\vec\beta_n)=c_1f(\vec\beta_1)+\
 >
 > La prima colonna dice che
 > $$f(\vec e_1)=0\cdot\begin{pmatrix}1&1\\0&0\end{pmatrix}-3\begin{pmatrix}0&0\\1&1\end{pmatrix}=\begin{pmatrix}0&0\\-3&-3\end{pmatrix}$$
+>
 > e la seconda che
 > $$f(\vec e_2)=2\begin{pmatrix}1&1\\0&0\end{pmatrix}+1\begin{pmatrix}0&0\\1&1\end{pmatrix}=\begin{pmatrix}2&2\\1&1\end{pmatrix}$$
+>
 > Quindi
 > $$f\begin{pmatrix}a\\b\end{pmatrix}=a\begin{pmatrix}0&0\\-3&-3\end{pmatrix}+b\begin{pmatrix}2&2\\1&1\end{pmatrix}$$
 
 >[!example]+ Altro esempio dello stesso tipo
 > $B=\left\langle\begin{pmatrix}0&1\\0&0\end{pmatrix},\begin{pmatrix}0&0\\1&0\end{pmatrix}\right\rangle$ e $M_{\mathcal E,B}(f)=\begin{pmatrix}1&3\\-2&0\end{pmatrix}$.
 > $$f(\vec e_1)=1\cdot\begin{pmatrix}0&1\\0&0\end{pmatrix}-2\begin{pmatrix}0&0\\1&0\end{pmatrix}=\begin{pmatrix}0&1\\-2&0\end{pmatrix},\qquad f(\vec e_2)=3\begin{pmatrix}0&1\\0&0\end{pmatrix}=\begin{pmatrix}0&3\\0&0\end{pmatrix}$$
+>
 > $$f\begin{pmatrix}a\\b\end{pmatrix}=a\begin{pmatrix}0&1\\-2&0\end{pmatrix}+b\begin{pmatrix}0&3\\0&0\end{pmatrix}$$
 
 >[!warning]+ Errori tipici

@@ -14,6 +14,7 @@ Nella nota sulla [[16 - Similitudine e diagonalizzazione|diagonalizzazione]] abb
 >[!info]+ Definizione
 > Una trasformazione $t:V\to V$ ha un autovalore $\lambda$ se esiste un vettore $\vec\zeta\neq\vec 0$ (un autovettore) tale che
 > $$t(\vec\zeta)=\lambda\vec\zeta$$
+>
 > Allo stesso modo, una matrice quadrata $T$ ha autovalore $\lambda$ con autovettore $\vec\zeta\neq\vec0$ se $T\vec\zeta=\lambda\vec\zeta$.
 
 Geometricamente, un autovettore è una direzione che la trasformazione non ruota: la allunga, la accorcia o la ribalta di un fattore $\lambda$.
@@ -56,11 +57,13 @@ Alcune scorciatoie:
 >[!example]+ Esempio (dall'esame di gennaio)
 > $A=\begin{pmatrix}0&4\\-1&6\end{pmatrix}$:
 > $$\det(A-\lambda I)=\begin{vmatrix}-\lambda&4\\-1&6-\lambda\end{vmatrix}=(-\lambda)(6-\lambda)+4=\lambda^2-6\lambda+4$$
+>
 > quindi $\lambda=\frac{6\pm\sqrt{36-16}}{2}=3\pm\sqrt5$. Controllo: la somma è $6$, come la traccia, e il prodotto è $9-5=4$, come il determinante.
 
 >[!example]+ Esempio con autovalori complessi (dall'esame di gennaio)
 > $A=\begin{pmatrix}1&5\\-2&3\end{pmatrix}$:
 > $$\det(A-\lambda I)=(1-\lambda)(3-\lambda)+10=\lambda^2-4\lambda+13$$
+>
 > Il discriminante è $16-52=-36$, quindi $\lambda=2\pm3i$ e non ci sono autovalori reali.
 > Per l'autovettore di $2+3i$ uso la seconda riga di $A-\lambda I$: $-2x+(1-3i)y=0$, quindi $\vec v=(1-3i,\ 2)$. Per $2-3i$ basta prendere il coniugato.
 
@@ -69,6 +72,7 @@ Alcune scorciatoie:
 >[!info]+ Definizione
 > L'autospazio dell'autovalore $\lambda$ è
 > $$V_\lambda=\{\vec\zeta\mid t(\vec\zeta)=\lambda\vec\zeta\}$$
+>
 > cioè, per una matrice, il nucleo di $T-\lambda I$.
 
 >[!tip]+ Lemma
@@ -90,10 +94,12 @@ Contiene tutti gli autovettori di $\lambda$ più il vettore nullo. Una combinazi
 >
 > Per $\lambda=1$: $A-I$ si riduce a $x+y+z=0$, quindi
 > $$V_1=\left[\left\{\begin{pmatrix}-1\\1\\0\end{pmatrix},\begin{pmatrix}-1\\0\\1\end{pmatrix}\right\}\right]$$
+>
 > Per $\lambda=4$: $A-4I=\begin{pmatrix}-2&1&1\\1&-2&1\\1&1&-2\end{pmatrix}$, e risolvendo si trova $V_4=[\{(1,1,1)\}]$ (infatti $A(1,1,1)=(4,4,4)$).
 >
 > Quindi
 > $$P=\begin{pmatrix}1&-1&-1\\1&1&0\\1&0&1\end{pmatrix},\qquad D=\begin{pmatrix}4&0&0\\0&1&0\\0&0&1\end{pmatrix},\qquad A=PDP^{-1}$$
+>
 > e torna con la traccia ($4+1+1=6$) e con il determinante ($4\cdot1\cdot1=4$).
 
 ## Molteplicità algebrica e geometrica
@@ -103,6 +109,7 @@ Contiene tutti gli autovettori di $\lambda$ più il vettore nullo. Una combinazi
 
 Vale sempre
 $$1\le\text{molteplicità geometrica}\le\text{molteplicità algebrica}$$
+
 e la molteplicità geometrica si calcola come $n-\operatorname{rk}(A-\lambda I)$.
 
 >[!example]+ Esempio di matrice non diagonalizzabile

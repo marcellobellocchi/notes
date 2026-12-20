@@ -13,8 +13,10 @@ Il primo capitolo del libro parte dai sistemi lineari, perché quasi tutto quell
 >[!info]+ Definizione
 > Una combinazione lineare delle variabili $x_1,\dots,x_n$ è un'espressione del tipo
 > $$a_1x_1 + a_2x_2 + \dots + a_nx_n$$
+>
 > dove i numeri $a_1,\dots,a_n\in\mathbb R$ sono i coefficienti. Un'equazione lineare è un'equazione della forma
 > $$a_1x_1 + a_2x_2 + \dots + a_nx_n = d$$
+>
 > dove $d\in\mathbb R$ è il termine noto (o costante).
 
 Una n-tupla $(s_1,\dots,s_n)$ è una soluzione dell'equazione se, mettendo gli $s_i$ al posto delle $x_i$, l'uguaglianza è vera. Una n-tupla risolve un sistema se risolve tutte le equazioni del sistema allo stesso tempo.
@@ -223,6 +225,7 @@ Un computer lavora in virgola mobile, cioè tiene solo un numero limitato di cif
 
 >[!example]+ Sistema quasi singolare
 > $$\begin{cases} x + 2y = 3\\ 1.00000001\,x + 2y = 3.00000001\end{cases}$$
+>
 > La soluzione è $(1,1)$, ma un computer con 8 cifre significative legge la seconda equazione come $1.0000000x+2y=3.0000000$ e conclude che il sistema è singolare. In più, cambiando $3.00000001$ in $3.00000003$ la soluzione diventa $(3,0)$: le due rette sono quasi uguali e basta pochissimo per spostare l'intersezione.
 
 Un problema in cui piccole variazioni dei dati producono grandi variazioni della soluzione si dice mal condizionato (*ill-conditioned*). Il numero di condizionamento misura proprio di quanto può venire amplificato un errore nei dati. In un sistema mal condizionato gli errori di arrotondamento vengono amplificati.
@@ -231,6 +234,7 @@ Il secondo problema sono i pivot piccoli.
 
 >[!example]+ Pivot piccolo (con 2 cifre significative)
 > $$\begin{cases} 0.001x + y = 1\\ x - y = 0\end{cases}$$
+>
 > La soluzione vera è $x=y=\frac{1}{1.001}$, cioè quasi 1. Se uso $0.001$ come pivot, $-1000\rho_1+\rho_2$ dà $-1001y=-1000$, che arrotondato diventa $-1000y=-1000$. Quindi $y=1$ e dalla prima equazione $x=0$, che è completamente sbagliato.
 >
 > Se invece come pivot uso l'1 della seconda equazione e faccio $-0.001\rho_2+\rho_1$, viene $1.001y=1$, cioè $y=1$, e poi $x=1$, che va bene.

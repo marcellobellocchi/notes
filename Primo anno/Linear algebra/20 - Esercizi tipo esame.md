@@ -75,6 +75,7 @@ $$\begin{cases}x+y-z=0\\2x-y+z=3\\x+2y+z=8\end{cases}$$
 >[!success]- Soluzione
 > $A\vec0=\vec0$, quindi $\vec0\in S$. Se $\vec x,\vec y\in S$ e $\alpha,\beta\in\mathbb R$,
 > $$A(\alpha\vec x+\beta\vec y)=\alpha A\vec x+\beta A\vec y=\alpha\vec0+\beta\vec0=\vec0$$
+>
 > quindi anche $\alpha\vec x+\beta\vec y$ sta in $S$, e per il criterio dei sottospazi $S$ è un sottospazio.
 > Il punto importante è far vedere che la combinazione sta in $S$, non solo in $\mathbb R^n$.
 
@@ -119,6 +120,7 @@ $$\begin{cases}x+y-z=0\\2x-y+z=3\\x+2y+z=8\end{cases}$$
 >[!success]- Soluzione
 > $[D]^{-1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}$, quindi
 > $$M_{C,D}(\operatorname{id})=[D]^{-1}[C]=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}\begin{pmatrix}1&3\\2&1\end{pmatrix}=\begin{pmatrix}\frac32&2\\-\frac12&1\end{pmatrix}$$
+>
 > Controllo: $\frac32(1,1)-\frac12(1,-1)=(1,2)$ e $2(1,1)+(1,-1)=(3,1)$.
 
 ## Determinanti e inverse
@@ -156,6 +158,7 @@ $$\begin{cases}x+y-z=0\\2x-y+z=3\\x+2y+z=8\end{cases}$$
 >
 > $P=\begin{pmatrix}1&1\\1&-2\end{pmatrix}$, $D=\begin{pmatrix}5&0\\0&2\end{pmatrix}$, $P^{-1}=\frac13\begin{pmatrix}2&1\\1&-1\end{pmatrix}$, quindi
 > $$A^n=PD^nP^{-1}=\frac13\begin{pmatrix}2\cdot5^n+2^n&5^n-2^n\\2\cdot5^n-2\cdot2^n&5^n+2\cdot2^n\end{pmatrix}$$
+>
 > Con $n=1$ viene $\frac13\begin{pmatrix}12&3\\6&9\end{pmatrix}=A$.
 
 **Esercizio 17.** $A=\begin{pmatrix}3&0&0\\0&3&1\\0&0&3\end{pmatrix}$ è diagonalizzabile?

@@ -19,6 +19,7 @@ La matrice nulla, con tutti gli elementi uguali a zero, rappresenta l'applicazio
 >[!info]+ Definizione
 > Il prodotto di una matrice $G$ di dimensione $m\times r$ per una matrice $H$ di dimensione $r\times n$ è la matrice $P=GH$ di dimensione $m\times n$ con
 > $$p_{i,j}=g_{i,1}h_{1,j}+g_{i,2}h_{2,j}+\dots+g_{i,r}h_{r,j}$$
+>
 > cioè l'elemento in posizione $(i,j)$ è il prodotto scalare tra la riga $i$ di $G$ e la colonna $j$ di $H$.
 
 Il prodotto si può fare solo se le colonne della prima sono tante quante le righe della seconda: $(m\times r)\cdot(r\times n)=m\times n$.
@@ -69,6 +70,7 @@ Un fatto utile: la colonna $j$ di $GH$ è $G$ per la colonna $j$ di $H$, e la ri
 
 Per esempio $C_{1,2}(-3)=\begin{pmatrix}1&0\\-3&1\end{pmatrix}$, e
 $$\begin{pmatrix}1&0\\-3&1\end{pmatrix}\begin{pmatrix}1&2\\3&4\end{pmatrix}=\begin{pmatrix}1&2\\0&-2\end{pmatrix}$$
+
 che è proprio il passaggio $-3\rho_1+\rho_2$.
 
 ## Matrice inversa
@@ -91,6 +93,7 @@ Proprietà da ricordare:
 
 >[!tip]+ Inversa di una matrice 2x2
 > $$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
+>
 > e l'inversa esiste se e solo se $ad-bc\neq0$.
 
 Cioè si scambiano gli elementi sulla diagonale, si cambia segno agli altri due e si divide per il determinante. Per esempio
@@ -119,6 +122,7 @@ In pratica si affianca l'identità e si riduce: $(H\,|\,I)\longrightarrow(I\,|\,
 > $$
 > Quindi
 > $$\begin{pmatrix}1&0&1\\0&2&1\\1&1&1\end{pmatrix}^{-1}=\begin{pmatrix}-1&-1&2\\-1&0&1\\2&1&-2\end{pmatrix}$$
+>
 > Conviene sempre controllare almeno un elemento: riga 1 per colonna 1 fa $-1+0+2=1$.
 
 C'è anche un altro modo, con la matrice aggiunta: $H^{-1}=\frac{1}{\det H}\operatorname{adj}(H)$, che si trova in [[14 - Determinanti]].

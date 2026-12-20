@@ -68,12 +68,14 @@ Con la matrice di prima: $50+84+96-105-48-80=-3$.
 
 >[!tip]+ Espansione per permutazioni
 > $$|T|=\sum_{\phi}\operatorname{sgn}(\phi)\;t_{1,\phi(1)}\,t_{2,\phi(2)}\cdots t_{n,\phi(n)}$$
+>
 > dove la somma è su tutte le permutazioni.
 
 Ogni termine prende un elemento da ogni riga e da ogni colonna. I termini sono $n!$, quindi è utile per la teoria ma lentissimo per i conti: il Topic *Speed of Calculating Determinants* fa notare che per $n=20$ servirebbero circa $2.4\cdot10^{18}$ operazioni, mentre Gauss ne richiede circa $n^3=8000$.
 
 Il determinante è lineare in ogni riga presa da sola:
 $$\det(\dots,\vec v+\vec w,\dots)=\det(\dots,\vec v,\dots)+\det(\dots,\vec w,\dots)$$
+
 ma non è lineare come funzione di tutta la matrice: in generale $\det(A+B)\neq\det A+\det B$.
 
 >[!tip]+ Teorema
@@ -140,6 +142,7 @@ Per le $2\times2$ ritorna la formula $\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\e
 >[!tip]+ Regola di Cramer
 > Se $A$ è $n\times n$ con $\det A\neq0$, l'unica soluzione di $A\vec x=\vec b$ è data da
 > $$x_i=\frac{\det(B_i)}{\det(A)}$$
+>
 > dove $B_i$ è la matrice $A$ con la colonna $i$ sostituita da $\vec b$.
 
 >[!example]+ Esempio

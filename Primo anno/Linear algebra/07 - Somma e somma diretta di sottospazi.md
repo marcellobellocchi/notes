@@ -13,6 +13,7 @@ Nel libro questa sottosezione è segnata come opzionale, ma serve per capire le 
 >[!info]+ Definizione
 > Se $W_1,\dots,W_k$ sono sottospazi di $V$, la loro somma è lo span della loro unione:
 > $$W_1+\dots+W_k=[W_1\cup\dots\cup W_k]$$
+>
 > In pratica sono tutti i vettori che si possono scrivere come $\vec w_1+\dots+\vec w_k$ con $\vec w_i\in W_i$.
 
 È il sottospazio più piccolo che li contiene tutti, mentre l'unione da sola in genere non è nemmeno un sottospazio (vedi [[03 - Spazi vettoriali e sottospazi]]).
@@ -26,6 +27,7 @@ Per trovare una base della somma si mettono insieme le basi dei singoli sottospa
 
 Le dimensioni seguono la formula di Grassmann:
 $$\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$$
+
 Nell'ultimo esempio: $2+2-1=3$.
 
 ## Somma diretta

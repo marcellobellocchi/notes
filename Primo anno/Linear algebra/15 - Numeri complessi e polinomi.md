@@ -13,6 +13,7 @@ Il quinto capitolo parla di autovalori, che sono le radici di un polinomio. Un p
 >[!tip]+ Teorema (divisione tra polinomi)
 > Se $p(x)$ è un polinomio e $d(x)$ un polinomio non nullo, esistono un quoziente $q(x)$ e un resto $r(x)$ tali che
 > $$p(x)=d(x)\cdot q(x)+r(x)$$
+>
 > con il grado di $r$ minore del grado di $d$.
 
 Due conseguenze (è il teorema di Ruffini):
@@ -37,6 +38,7 @@ Due cose che tornano utili con gli autovalori:
 
 Le operazioni sono quelle che ci si aspetta, ricordandosi che $i^2=-1$:
 $$(a+bi)+(c+di)=(a+c)+(b+d)i$$
+
 $$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$$
 
 Il coniugato di $a+bi$ è $a-bi$, e $z\bar z=a^2+b^2$. Il modulo è $|z|=\sqrt{a^2+b^2}$. Per dividere si moltiplica sopra e sotto per il coniugato del denominatore: $\frac{1}{a+bi}=\frac{a-bi}{a^2+b^2}$.
@@ -53,6 +55,7 @@ Se un polinomio ha coefficienti reali e $a+bi$ è una sua radice, anche il coniu
 >[!tip]+ Teorema fondamentale dell'algebra
 > Ogni polinomio a coefficienti complessi di grado $n\ge1$ si scompone in $n$ fattori di primo grado:
 > $$p(x)=c\,(x-\lambda_1)(x-\lambda_2)\cdots(x-\lambda_n)$$
+>
 > e la scomposizione è unica. In particolare ha sempre almeno una radice complessa.
 
 ## Spazi vettoriali complessi

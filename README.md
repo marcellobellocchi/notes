@@ -9,6 +9,7 @@ index.md              home page of the notes
 Primo anno/           first year courses
   Calculus I/
   Computer Architecture/
+    Primo semestre/   numbered notes 01–18 (Computer Architecture I)
   Linear algebra/     numbered notes 01–20 + hub "Linear algebra.md"
   Legenda simboli.md  math symbols used in the notes
 pdf/

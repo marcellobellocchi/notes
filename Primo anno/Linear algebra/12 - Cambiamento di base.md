@@ -21,6 +21,7 @@ Lo stesso vettore ha coordinate diverse in basi diverse, e la stessa applicazion
 
 >[!tip]+ Lemma
 > $$\operatorname{Rep}_{B,D}(\operatorname{id})\cdot\operatorname{Rep}_B(\vec v)=\operatorname{Rep}_D(\vec v)$$
+>
 > e ogni matrice che trasforma così le coordinate è una matrice di cambiamento di base.
 
 Una matrice è di cambiamento di base se e solo se è non singolare, e la matrice per tornare indietro è l'inversa: $\operatorname{Rep}_{D,B}(\operatorname{id})=\operatorname{Rep}_{B,D}(\operatorname{id})^{-1}$.
@@ -70,12 +71,14 @@ Si legge da destra a sinistra, come le composizioni.
 
 Il caso più importante è quello delle trasformazioni $t:V\to V$, dove si usa la stessa base in partenza e in arrivo. Se $T$ è la matrice rispetto a $B$ e $P=\operatorname{Rep}_{\hat B,B}(\operatorname{id})$ (cioè le colonne di $P$ sono i vettori della nuova base, scritti nella vecchia), la matrice nella nuova base è
 $$\hat T=P^{-1}\,T\,P$$
+
 Da qui nasce la similitudine, vedi [[16 - Similitudine e diagonalizzazione]].
 
 >[!example]+ Esempio
 > $t(x,y)=(y,x)$ è la riflessione rispetto alla retta $y=x$, e nella base canonica ha matrice $T=\begin{pmatrix}0&1\\1&0\end{pmatrix}$.
 > Prendo come nuova base $\hat B=\left\langle\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\rangle$, quindi $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ e $P^{-1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}$.
 > $$\hat T=P^{-1}TP=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}\begin{pmatrix}1&-1\\1&1\end{pmatrix}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$$
+>
 > Torna: la riflessione lascia fermo $(1,1)$ e ribalta $(1,-1)$.
 
 ## Matrici equivalenti

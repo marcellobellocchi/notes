@@ -26,6 +26,7 @@ Non dipende da quale vettore si sceglie per generare la retta (con $2\vec s$ vie
 >[!example]+ Esempio
 > $\vec v=(2,3)$ e $\vec s=(1,1)$: $\vec v\cdot\vec s=5$ e $\vec s\cdot\vec s=2$, quindi
 > $$\operatorname{proj}_{[\vec s]}(\vec v)=\frac52\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}5/2\\5/2\end{pmatrix}$$
+>
 > e infatti $\vec v-\operatorname{proj}=(-\frac12,\frac12)$ è perpendicolare a $(1,1)$.
 
 ## Basi ortogonali
@@ -75,6 +76,7 @@ Se $V=M\oplus N$ (vedi [[07 - Somma e somma diretta di sottospazi]]), ogni $\vec
 >[!info]+ Definizione
 > Il complemento ortogonale di un sottospazio $M$ di $\mathbb R^n$ è l'insieme dei vettori perpendicolari a tutti i vettori di $M$:
 > $$M^\perp=\{\vec v\in\mathbb R^n\mid\vec v\cdot\vec m=0\text{ per ogni }\vec m\in M\}$$
+>
 > La proiezione ortogonale su $M$ è la proiezione su $M$ lungo $M^\perp$.
 
 >[!tip]+ Lemma
@@ -91,6 +93,7 @@ Se la base di $M$ è ortogonale è più semplice: la proiezione è la somma dell
 >[!example]+ Esempio
 > Proietto $\vec v=(1,2,3)$ sul piano generato da $(1,1,0)$ e $(1,-1,2)$, che sono perpendicolari tra loro.
 > $$\operatorname{proj}_M(\vec v)=\frac{3}{2}(1,1,0)+\frac{5}{6}(1,-1,2)=\left(\frac73,\frac23,\frac53\right)$$
+>
 > Il resto $\vec v-\operatorname{proj}_M(\vec v)=\left(-\frac43,\frac43,\frac43\right)$ è un multiplo di $(-1,1,1)$, che è perpendicolare al piano.
 
 >[!todo]+ Esercizi

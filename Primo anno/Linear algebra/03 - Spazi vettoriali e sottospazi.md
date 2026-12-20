@@ -64,6 +64,7 @@ In pratica si controlla che:
 >[!example]+ Esempio
 > $P=\{(x,y,z)\in\mathbb R^3\mid x+y+z=0\}$. Lo zero ci sta. Se $(x_1,y_1,z_1)$ e $(x_2,y_2,z_2)$ stanno in $P$, allora
 > $$(r_1x_1+r_2x_2)+(r_1y_1+r_2y_2)+(r_1z_1+r_2z_2)=r_1\cdot 0+r_2\cdot 0=0$$
+>
 > quindi anche la combinazione sta in $P$. È un sottospazio, e risolvendo l'equazione si vede che
 > $$P=\left\{y\begin{pmatrix}-1\\1\\0\end{pmatrix}+z\begin{pmatrix}-1\\0\\1\end{pmatrix}\;\middle|\;y,z\in\mathbb R\right\}$$
 
@@ -81,6 +82,7 @@ Ogni spazio ha almeno due sottospazi, quello banale $\{\vec 0\}$ e sé stesso (c
 >[!info]+ Definizione
 > Lo span (o spazio generato) di un sottoinsieme non vuoto $S$ è l'insieme di tutte le combinazioni lineari di vettori di $S$:
 > $$[S]=\{\,c_1\vec s_1+\dots+c_n\vec s_n\mid c_i\in\mathbb R,\ \vec s_i\in S\,\}$$
+>
 > Per convenzione lo span dell'insieme vuoto è $\{\vec 0\}$.
 
 Il libro usa le parentesi quadre, ma si trova anche $\operatorname{span}(S)$ o $\langle S\rangle$.

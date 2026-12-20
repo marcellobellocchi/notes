@@ -28,6 +28,7 @@ Mettendo insieme i due lemmi: per trovare una base dello spazio riga si riduce a
 
 Lo spazio colonna è importante perché
 $$A\vec x = x_1\cdot(\text{colonna }1)+\dots+x_n\cdot(\text{colonna }n)$$
+
 quindi il sistema $A\vec x=\vec d$ ha soluzione se e solo se $\vec d$ sta nello spazio colonna di $A$.
 
 >[!info]+ Definizione

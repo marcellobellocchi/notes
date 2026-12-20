@@ -1,3 +1,6 @@
+---
+title: Notes
+---
 # Notes
 
 Questi sono gli appunti raccolti durante il mio percorso alla **Sapienza Università di Roma**, nel corso **Applied Computer Science and Artificial Intelligence**.

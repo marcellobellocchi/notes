@@ -18,6 +18,7 @@ Le formule e i fatti principali in una pagina, da ripassare prima dello scritto.
 ## Vettori
 
 $$|\vec v|=\sqrt{v_1^2+\dots+v_n^2}\qquad\vec u\cdot\vec v=\sum u_iv_i\qquad\cos\theta=\frac{\vec u\cdot\vec v}{|\vec u||\vec v|}$$
+
 $$|\vec u+\vec v|\le|\vec u|+|\vec v|\qquad|\vec u\cdot\vec v|\le|\vec u||\vec v|\qquad\vec u\perp\vec v\iff\vec u\cdot\vec v=0$$
 
 ## Spazi vettoriali
@@ -45,7 +46,9 @@ $$|\vec u+\vec v|\le|\vec u|+|\vec v|\qquad|\vec u\cdot\vec v|\le|\vec u||\vec v
 ## Matrici associate e cambi di base
 
 $$M_{B,D}(h)=\Big(\operatorname{Rep}_D(h(\vec\beta_1))\ \Big|\ \cdots\ \Big|\ \operatorname{Rep}_D(h(\vec\beta_n))\Big)\qquad\operatorname{Rep}_D(h(\vec v))=M_{B,D}(h)\operatorname{Rep}_B(\vec v)$$
+
 $$M_{B,D}(\operatorname{id})=[D]^{-1}[B]\qquad\hat H=M_{D,\hat D}(\operatorname{id})\;H\;M_{\hat B,B}(\operatorname{id})\qquad\hat T=P^{-1}TP$$
+
 - La colonna $j$ sono le coordinate in $D$ dell'immagine del $j$-esimo vettore di $B$. Righe = dimensione del codominio, colonne = dimensione del dominio.
 - Suriettiva se il rango è uguale al numero di righe, iniettiva se è uguale al numero di colonne.
 

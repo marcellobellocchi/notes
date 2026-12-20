@@ -26,6 +26,7 @@ Controllare la definizione così com'è sarebbe lungo, perché bisognerebbe prov
 >[!tip]+ Lemma
 > Un insieme $\{\vec s_1,\dots,\vec s_n\}$ è linearmente indipendente se e solo se l'unico modo di ottenere il vettore nullo
 > $$c_1\vec s_1+c_2\vec s_2+\dots+c_n\vec s_n=\vec 0$$
+>
 > è con tutti i coefficienti uguali a zero, $c_1=\dots=c_n=0$.
 
 >[!abstract]- Dimostrazione
@@ -62,6 +63,7 @@ Si scrive $c_1\vec s_1+\dots+c_n\vec s_n=\vec 0$ come sistema omogeneo, mettendo
 >[!example]+ Esempio con i polinomi
 > $\{1+x,\ 1-x,\ x^2\}$ in $\mathcal P_2$. Se $c_1(1+x)+c_2(1-x)+c_3x^2=0$, uguagliando i coefficienti dei termini dello stesso grado:
 > $$c_1+c_2=0,\qquad c_1-c_2=0,\qquad c_3=0$$
+>
 > quindi tutti i $c_i$ sono 0 e i polinomi sono indipendenti.
 
 Per $n$ vettori di $\mathbb R^n$ c'è anche la scorciatoia del determinante: sono indipendenti se e solo se la matrice che li ha come colonne ha determinante diverso da 0 (vedi [[14 - Determinanti]]).

@@ -25,6 +25,7 @@ Per ricordare: iniettiva vuol dire che due vettori diversi vanno in due immagini
 >[!example]+ Esempio
 > La funzione $f:\mathcal P_2\to\mathbb R^3$ data da
 > $$f(a+bx+cx^2)=\begin{pmatrix}a\\b\\c\end{pmatrix}$$
+>
 > è un isomorfismo. È iniettiva perché se due polinomi hanno la stessa immagine hanno gli stessi coefficienti, è suriettiva perché ogni $(a,b,c)$ viene da $a+bx+cx^2$, e rispetta somma e prodotto perché questi si fanno coefficiente per coefficiente.
 
 Allo stesso modo $\mathcal M_{2\times2}\cong\mathbb R^4$ (si mettono i quattro elementi in colonna) e il piano $\{x+y+z=0\}$ è isomorfo a $\mathbb R^2$. In generale, se $B$ è una base di $V$ con $n$ elementi, la funzione $\vec v\mapsto\operatorname{Rep}_B(\vec v)$ è un isomorfismo tra $V$ e $\mathbb R^n$.
@@ -56,6 +57,7 @@ Un isomorfismo manda insiemi indipendenti in insiemi indipendenti, insiemi che g
 > Se sono isomorfi, l'isomorfismo manda una base di $V$ in una base di $W$, quindi le basi hanno lo stesso numero di elementi.
 > Se hanno la stessa dimensione $n$, si prendono una base $\langle\vec\beta_1,\dots,\vec\beta_n\rangle$ di $V$ e una base $\langle\vec\delta_1,\dots,\vec\delta_n\rangle$ di $W$ e si definisce
 > $$c_1\vec\beta_1+\dots+c_n\vec\beta_n\;\longmapsto\;c_1\vec\delta_1+\dots+c_n\vec\delta_n$$
+>
 > che è ben definita perché le coordinate sono uniche, ed è un isomorfismo.
 
 >[!tip]+ Corollario

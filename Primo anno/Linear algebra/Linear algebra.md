@@ -7,7 +7,7 @@ tags:
 # Algebra lineare
 
 >[!tip] L'esame
->L'esame di algebra lineare (o Linear algebra in corsi in lingua inglese) ha come obiettivo formativo l'istruzione delle tecniche per il calcolo di problemi di natura lineare, e le approssimazioni linearizzate di problemi non lineari. Questo esame si svolge solo il primo semestre del primo anno, con il prof. Tschaikowski.
+>L'esame di algebra lineare (o Linear algebra in corsi in lingua inglese) ha come obiettivo formativo l'istruzione delle tecniche per il calcolo di problemi di natura lineare, e le approssimazioni linearizzate di problemi non lineari. Questo esame si svolge solo il primo semestre del primo anno
 
 Il libro di riferimento è *Linear Algebra* di Jim Hefferon ([[Linear algebra - Hefferon.pdf|pdf]]). Il testo dell'esame di gennaio 2026 è in [[Linear algebra - esame 2026-01.pdf]]. Queste note arrivano fino al capitolo 5, sezione II compresa (similitudine, diagonalizzazione e autovalori), più qualche *Topic* del libro che è uscito all'esame.
 
