@@ -91,7 +91,7 @@ Per calcolare $M^\perp$: se $M$ è generato dalle righe di una matrice $A$, allo
 Se la base di $M$ è ortogonale è più semplice: la proiezione è la somma delle proiezioni sulle singole rette.
 
 >[!example]+ Esempio
-> Proietto $\vec v=(1,2,3)$ sul piano generato da $(1,1,0)$ e $(1,-1,2)$, che sono perpendicolari tra loro.
+> Si proietta $\vec v=(1,2,3)$ sul piano generato da $(1,1,0)$ e $(1,-1,2)$, che sono perpendicolari tra loro.
 > $$\operatorname{proj}_M(\vec v)=\frac{3}{2}(1,1,0)+\frac{5}{6}(1,-1,2)=\left(\frac73,\frac23,\frac53\right)$$
 >
 > Il resto $\vec v-\operatorname{proj}_M(\vec v)=\left(-\frac43,\frac43,\frac43\right)$ è un multiplo di $(-1,1,1)$, che è perpendicolare al piano.

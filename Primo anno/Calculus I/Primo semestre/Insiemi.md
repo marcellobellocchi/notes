@@ -5,7 +5,7 @@
 >1.  è possibile stabilire con assoluta certezza se un elemento appartiene all'insieme
 >2.  gli elementi dell'insieme sono tutti diversi fra loro
 
-Diversi rami della matematica fanno uso degli insiemi, e fra le altre cose, vengono usati per categorizzare i numeri. Gli insiemi principalmente utilizzati a questo scopo sono l'insieme dei numeri **naturali**, dei numeri **interi**, dei numeri **razionali** e dei numeri **reali**. Esistono altri insiemi, ma per adesso esploriamo questi.
+Diversi rami della matematica fanno uso degli insiemi, e fra le altre cose, vengono usati per categorizzare i numeri. Gli insiemi principalmente utilizzati a questo scopo sono l'insieme dei numeri **naturali**, dei numeri **interi**, dei numeri **razionali** e dei numeri **reali**. Esistono altri insiemi, ma per adesso ci si limita a questi.
 
 I numeri naturali sono quelli che si usano per contare:
 $$
@@ -36,9 +36,9 @@ $$
 >*  Ad ogni numero reale corrisponde uno e un solo punto sulla retta numerica
 >*  Per ogni coppia di numeri reali, è sempre possibile confrontarli per vedere se uno è maggiore, minore o uguale rispetto all'altro.
 >* Tra due numeri reali ce ne sono infiniti altri. questa proprietà viene definita densità dei numeri reali, e caratterizza anche l'insieme dei numeri razionali e irrazionali
->*  $\mathbb{R}$ rispetta l'assioma della [[#Assioma della completezza|completezza]]: su questo espanderemo a seguito della definizione di estremi
+>*  $\mathbb{R}$ rispetta l'assioma della [[#Assioma della completezza|completezza]]: l'argomento viene ripreso dopo la definizione di estremi
 
-Rivisiteremo la definizione di completezza dei numeri reali più tardi, dopo la definizione degli estremi di un insieme.
+La definizione di completezza dei numeri reali verrà ripresa più avanti, dopo la definizione degli estremi di un insieme.
 
 Non tutti gli insiemi consentono tutte le operazioni: l'insieme dei numeri naturali consente solo somma e moltiplicazione, gli interi aggiungono a queste le sottrazioni, e gli altri due consentono tutte e 4 le operazioni basiche:
 $$
@@ -60,7 +60,7 @@ $$
 $$
 ## Estremi di un insieme
 
-Per definire gli insiemi, definiamo prima il concetto di numero maggiorante e minorante.
+Per definire gli insiemi, serve prima il concetto di numero maggiorante e minorante.
 Un numero si dice maggiorante se $\forall x\in A, x\leq M$, e minorante se $\forall x\in A,m\leq x$.
 Molti numeri possono essere minoranti e maggioranti, e per questo sono contenuti in un insieme, l'insieme dei numeri maggioranti e minoranti. L'estremo superiore (o supremo) è definito come il minimo dell'insieme dei numeri maggioranti
 

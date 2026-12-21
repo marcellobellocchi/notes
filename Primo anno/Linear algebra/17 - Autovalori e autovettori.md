@@ -7,7 +7,7 @@ tags:
 ---
 # Autovalori e autovettori
 
-Nella nota sulla [[16 - Similitudine e diagonalizzazione|diagonalizzazione]] abbiamo visto che una matrice è diagonalizzabile quando c'è una base di vettori che la trasformazione si limita ad allungare o accorciare. Questi vettori sono gli autovettori, e i fattori di allungamento sono gli autovalori.
+Nella nota sulla [[16 - Similitudine e diagonalizzazione|diagonalizzazione]] si è visto che una matrice è diagonalizzabile quando c'è una base di vettori che la trasformazione si limita ad allungare o accorciare. Questi vettori sono gli autovettori, e i fattori di allungamento sono gli autovalori.
 
 ## Definizioni
 
@@ -65,7 +65,7 @@ Alcune scorciatoie:
 > $$\det(A-\lambda I)=(1-\lambda)(3-\lambda)+10=\lambda^2-4\lambda+13$$
 >
 > Il discriminante è $16-52=-36$, quindi $\lambda=2\pm3i$ e non ci sono autovalori reali.
-> Per l'autovettore di $2+3i$ uso la seconda riga di $A-\lambda I$: $-2x+(1-3i)y=0$, quindi $\vec v=(1-3i,\ 2)$. Per $2-3i$ basta prendere il coniugato.
+> Per l'autovettore di $2+3i$ si usa la seconda riga di $A-\lambda I$: $-2x+(1-3i)y=0$, quindi $\vec v=(1-3i,\ 2)$. Per $2-3i$ basta prendere il coniugato.
 
 ## Autospazi
 
@@ -82,10 +82,10 @@ Contiene tutti gli autovettori di $\lambda$ più il vettore nullo. Una combinazi
 
 ## Il procedimento
 
-1. Calcolo $p(\lambda)=\det(A-\lambda I)$.
-2. Trovo le radici, con la loro molteplicità.
-3. Per ogni autovalore risolvo $(A-\lambda I)\vec x=\vec0$ con Gauss e trovo una base dell'autospazio. Se Gauss dà solo la soluzione nulla c'è un errore nei conti, perché $A-\lambda I$ deve essere singolare.
-4. Se in tutto ho $n$ autovettori indipendenti, li metto come colonne di $P$ e gli autovalori, nello stesso ordine, sulla diagonale di $D$. Allora $A=PDP^{-1}$.
+1. Si calcola $p(\lambda)=\det(A-\lambda I)$.
+2. Si trovano le radici, con la loro molteplicità.
+3. Per ogni autovalore si risolve $(A-\lambda I)\vec x=\vec0$ con Gauss e si trova una base dell'autospazio. Se Gauss dà solo la soluzione nulla c'è un errore nei conti, perché $A-\lambda I$ deve essere singolare.
+4. Se in tutto ci sono $n$ autovettori indipendenti, si mettono come colonne di $P$ e gli autovalori, nello stesso ordine, sulla diagonale di $D$. Allora $A=PDP^{-1}$.
 
 >[!example]+ Esempio 3x3
 > $A=\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix}$.

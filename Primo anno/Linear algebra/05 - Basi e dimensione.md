@@ -88,7 +88,7 @@ Quindi $\dim\mathbb R^n=n$, $\dim\mathcal P_n=n+1$, $\dim\mathcal M_{m\times n}=
 > - un insieme di esattamente $n$ vettori è indipendente se e solo se genera lo spazio
 > - se $W$ è un sottospazio, $\dim W\le n$, e $\dim W=n$ solo se $W$ è tutto lo spazio
 
-Il quarto punto è comodo: se ho il numero giusto di vettori basta controllare una sola delle due condizioni. Per esempio $\langle(1,2),(3,4)\rangle$ è una base di $\mathbb R^2$ perché sono due vettori non paralleli in uno spazio di dimensione 2, senza bisogno di verificare che generino.
+Il quarto punto è comodo: con il numero giusto di vettori basta controllare una sola delle due condizioni. Per esempio $\langle(1,2),(3,4)\rangle$ è una base di $\mathbb R^2$ perché sono due vettori non paralleli in uno spazio di dimensione 2, senza bisogno di verificare che generino.
 
 >[!example]+ Dimensione di un sottospazio
 > $W=\{(x,y,z,w)\in\mathbb R^4\mid x+y=0,\ z-w=0\}$. Risolvendo, $x=-y$ e $z=w$ con $y$ e $w$ libere:

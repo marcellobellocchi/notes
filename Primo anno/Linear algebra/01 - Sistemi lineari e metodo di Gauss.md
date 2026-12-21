@@ -116,7 +116,7 @@ Quando ci sono variabili libere si usano come parametri, cioè si scrivono le va
 > \xrightarrow{-2\rho_1+\rho_2}
 > \begin{cases} x + y + z = 4\\ \phantom{x+y+{}}z = 3\end{cases}
 > $$
-> Abbiamo $z=3$, la $y$ è libera e $x=1-y$. Scritto con i vettori:
+> Si ha $z=3$, la $y$ è libera e $x=1-y$. Scritto con i vettori:
 > $$
 > \left\{ \begin{pmatrix}1\\0\\3\end{pmatrix} + y\begin{pmatrix}-1\\1\\0\end{pmatrix} \;\middle|\; y\in\mathbb R \right\}
 > $$
@@ -235,9 +235,9 @@ Il secondo problema sono i pivot piccoli.
 >[!example]+ Pivot piccolo (con 2 cifre significative)
 > $$\begin{cases} 0.001x + y = 1\\ x - y = 0\end{cases}$$
 >
-> La soluzione vera è $x=y=\frac{1}{1.001}$, cioè quasi 1. Se uso $0.001$ come pivot, $-1000\rho_1+\rho_2$ dà $-1001y=-1000$, che arrotondato diventa $-1000y=-1000$. Quindi $y=1$ e dalla prima equazione $x=0$, che è completamente sbagliato.
+> La soluzione vera è $x=y=\frac{1}{1.001}$, cioè quasi 1. Usando $0.001$ come pivot, $-1000\rho_1+\rho_2$ dà $-1001y=-1000$, che arrotondato diventa $-1000y=-1000$. Quindi $y=1$ e dalla prima equazione $x=0$, che è completamente sbagliato.
 >
-> Se invece come pivot uso l'1 della seconda equazione e faccio $-0.001\rho_2+\rho_1$, viene $1.001y=1$, cioè $y=1$, e poi $x=1$, che va bene.
+> Se invece si usa come pivot l'1 della seconda equazione e si fa $-0.001\rho_2+\rho_1$, viene $1.001y=1$, cioè $y=1$, e poi $x=1$, che va bene.
 
 >[!info]+ Pivoting parziale
 > A ogni passo si guarda la colonna corrente, dal pivot in giù, si prende l'elemento con valore assoluto più grande e si scambia la sua riga con quella corrente. Poi si elimina come al solito. Una variante ancora migliore è il pivoting parziale scalato.

@@ -27,9 +27,9 @@ Con la codifica binaria, se il numero di stati non è una potenza di 2 alcune co
 ### Versione Moore
 
 Servono tre stati, perché l'uscita deve stare nello stato:
-- S0: ho visto un 1 e prima c'era un 1 (o sono appena partita), non sorrido
-- S1: ho visto uno 0, non sorrido
-- S2: ho visto un 1 e prima c'era uno 0, sorrido
+- S0: è arrivato un 1 e prima c'era un 1 (o la FSM è appena partita), niente sorriso
+- S1: è arrivato uno 0, niente sorriso
+- S2: è arrivato un 1 e prima c'era uno 0, sorriso
 
 ```mermaid
 stateDiagram-v2
@@ -148,11 +148,11 @@ Una **Mealy registrata** (o sincrona) mette dei registri sulle uscite: le uscite
 > Con la codifica naturale (S00 = 00, ecc.) lo stato successivo è $S'_1=S_0$, $S'_0=x$: è uno shift register. Le uscite sono $y_1=S_1\overline{S_0}x$ e $y_0=S_1S_0\overline x$.
 
 >[!example]+ Esempio: le stesse sequenze, senza sovrapposizioni
-> Dopo aver riconosciuto una sequenza si riparte da zero. Lo stato non sono più semplicemente gli ultimi due bit, ma "quanto della sequenza ho già visto":
+> Dopo aver riconosciuto una sequenza si riparte da zero. Lo stato non sono più semplicemente gli ultimi due bit, ma "quanta parte della sequenza è già arrivata":
 > - R: niente di utile (le due sequenze iniziano con 1, quindi uno 0 iniziale non serve)
-> - S01: ho visto "1"
-> - S10: ho visto "10"
-> - S11: ho visto "11"
+> - S01: è arrivato "1"
+> - S10: è arrivato "10"
+> - S11: è arrivato "11"
 >
 > | Stato | $x$ | Stato succ. | $y_1$ | $y_0$ |
 > |---|---|---|---|---|
@@ -171,7 +171,7 @@ Una **Mealy registrata** (o sincrona) mette dei registri sulle uscite: le uscite
 > - con sovrapposizioni: lo stato sono gli ultimi $n-1$ bit (Mealy) o gli ultimi $n$ bit (Moore, più gli stati iniziali se servono)
 > - senza sovrapposizioni: lo stato è il prefisso della sequenza visto finora; dopo un riconoscimento si torna allo stato iniziale
 > - in ogni caso si controlla ogni stato con tutti e due i valori dell'ingresso
-> - se il testo dice di non ignorare le prime uscite, servono stati iniziali in più (per esempio "ho visto un bit solo"), che poi diventano irraggiungibili
+> - se il testo dice di non ignorare le prime uscite, servono stati iniziali in più (per esempio "è arrivato un bit solo"), che poi diventano irraggiungibili
 
 >[!example]+ Esempio: distributore di bibite (Mealy)
 > Una bibita costa 50 centesimi. La macchina accetta monete da 10, 20 e 50, una alla volta, segnalate dagli ingressi $I_{10}$, $I_{20}$, $I_{50}$. L'uscita $O=1$ quando il totale arriva ad almeno 50: si dà la bibita, si tolgono 50 centesimi e il resto rimane per il cliente successivo.

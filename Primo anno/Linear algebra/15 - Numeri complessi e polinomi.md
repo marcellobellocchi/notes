@@ -60,7 +60,7 @@ Se un polinomio ha coefficienti reali e $a+bi$ è una sua radice, anche il coniu
 
 ## Spazi vettoriali complessi
 
-Tutto quello che abbiamo fatto finora funziona allo stesso modo se gli scalari sono numeri complessi invece che reali: $\mathbb C^n$, basi, dimensione, applicazioni lineari, matrici, determinanti, e Gauss con l'aritmetica complessa.
+Tutto quello che si è fatto finora funziona allo stesso modo se gli scalari sono numeri complessi invece che reali: $\mathbb C^n$, basi, dimensione, applicazioni lineari, matrici, determinanti, e Gauss con l'aritmetica complessa.
 
 Serve perché una matrice reale può non avere autovalori reali. La rotazione di $90°$ in $\mathbb R^2$, $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, non lascia ferma nessuna direzione: il suo polinomio caratteristico è $x^2+1$, che ha come radici $\pm i$. Lavorando sui complessi invece gli autovalori ci sono sempre.
 

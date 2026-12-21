@@ -120,7 +120,7 @@ Le funzioni possono anche essere traslate: una funzione $f\left(x-h\right) + k$,
 
 ##### Funzioni inverse 
 
-Prima di definire le funzioni inverse, dobbiamo conoscere i concetti di iniettività e suriettività. Una funzione si dice **iniettiva** laddove tutti i valori di $x$ danno valori di $y$ diversi; non potrà quindi esistere in una funzione iniettiva due valori come $f\left(3\right) = 7$ e $f\left(5\right) = 7$. Una funzione **suriettiva** è invece una funzione la cui immagine  assume tutti i valori del codominio. Una funzione è **biiettiva** quando rispetta sia la suriettività che la iniettività. Si possono anche selezionare intervalli in cui una funzione è suriettiva, iniettiva o biiettiva.
+Prima di definire le funzioni inverse servono i concetti di iniettività e suriettività. Una funzione si dice **iniettiva** laddove tutti i valori di $x$ danno valori di $y$ diversi; non potrà quindi esistere in una funzione iniettiva due valori come $f\left(3\right) = 7$ e $f\left(5\right) = 7$. Una funzione **suriettiva** è invece una funzione la cui immagine  assume tutti i valori del codominio. Una funzione è **biiettiva** quando rispetta sia la suriettività che la iniettività. Si possono anche selezionare intervalli in cui una funzione è suriettiva, iniettiva o biiettiva.
 
 Le funzioni possono essere invertite solo se esse sono iniettive. Questo per la stessa definizione di una funzione: quello che in una funzione normale è $y$, in una funzione inversa è $x$, questo comporterebbe più $x$ che restituiscono un valore $y$, violando questa regola.
 

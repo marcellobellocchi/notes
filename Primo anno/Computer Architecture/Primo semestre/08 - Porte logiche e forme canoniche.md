@@ -98,7 +98,7 @@ Nei maxtermini i letterali sono "al contrario" rispetto ai mintermini. Riga $A=1
 SOP e POS descrivono la stessa funzione. La SOP è più corta quando la funzione vale 1 in poche righe, la POS quando vale 0 in poche righe.
 
 >[!example]+ Esempio
-> Vado a pranzo in mensa ($E=1$) a meno che sia chiusa ($O=0$) o che ci siano solo corndog ($C=1$).
+> Si pranza in mensa ($E=1$) a meno che sia chiusa ($O=0$) o che ci siano solo corndog ($C=1$).
 >
 > | O | C | E |
 > |---|---|---|

@@ -76,7 +76,7 @@ In complemento a due l'intervallo è $[-2^{m-1},\;2^{m-1}-2^{-f}]$.
 > $-9{,}375$ su 16 bit, 8 interi e 8 frazionari, in esadecimale.
 > $9=00001001$, $0{,}375=0{,}25+0{,}125=0{,}01100000$, quindi $+9{,}375=0000\,1001{,}0110\,0000$.
 > - modulo e segno: $1000\,1001{,}0110\,0000=$ `0x8960`
-> - complemento a due: inverto, $1111\,0110{,}1001\,1111$, e sommo 1: $1111\,0110{,}1010\,0000=$ `0xF6A0`
+> - complemento a due: si invertono i bit, $1111\,0110{,}1001\,1111$, e si somma 1: $1111\,0110{,}1010\,0000=$ `0xF6A0`
 >
 > Controllo veloce: $-9{,}375\cdot2^8=-2400$, e $65536-2400=63136=$ `0xF6A0`.
 

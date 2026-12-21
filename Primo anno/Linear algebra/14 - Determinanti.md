@@ -6,7 +6,7 @@ tags:
 ---
 # Determinanti
 
-Per le matrici $2\times2$ sappiamo già che $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ è non singolare se e solo se $ad-bc\neq0$. Il determinante generalizza $ad-bc$ a tutte le matrici quadrate: un solo numero che dice se la matrice è singolare o no.
+Per le matrici $2\times2$ si sa già che $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ è non singolare se e solo se $ad-bc\neq0$. Il determinante generalizza $ad-bc$ a tutte le matrici quadrate: un solo numero che dice se la matrice è singolare o no.
 
 ## Definizione
 

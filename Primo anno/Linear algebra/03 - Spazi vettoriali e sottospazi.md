@@ -23,7 +23,7 @@ Un vettore non deve per forza essere una colonna di numeri. Anche i polinomi, le
 > 9. $(rs)\cdot\vec v = r\cdot(s\cdot\vec v)$
 > 10. $1\cdot\vec v=\vec v$
 
-Sono tutte proprietà che conosciamo già dai numeri reali. Da queste seguono anche $0\cdot\vec v=\vec 0$, $r\cdot\vec 0=\vec 0$ e che l'opposto di $\vec v$ è $(-1)\cdot\vec v$, che scriviamo $-\vec v$.
+Sono tutte proprietà già note dai numeri reali. Da queste seguono anche $0\cdot\vec v=\vec 0$, $r\cdot\vec 0=\vec 0$ e che l'opposto di $\vec v$ è $(-1)\cdot\vec v$, che si scrive $-\vec v$.
 
 Uno spazio con un solo elemento si chiama banale (*trivial*): l'unico elemento deve essere $\vec 0$. Uno spazio vettoriale vuoto invece non esiste, perché la condizione 4 chiede che ci sia almeno il vettore nullo.
 

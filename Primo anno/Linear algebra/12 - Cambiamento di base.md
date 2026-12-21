@@ -28,7 +28,7 @@ Una matrice è di cambiamento di base se e solo se è non singolare, e la matric
 
 ### Come calcolarla in pratica
 
-Chiamo $[B]$ la matrice che ha come colonne i vettori di $B$ scritti normalmente.
+Sia $[B]$ la matrice che ha come colonne i vettori di $B$ scritti normalmente.
 - Per andare da $B$ alla base canonica: $\operatorname{Rep}_{B,\mathcal E}(\operatorname{id})=[B]$, cioè basta mettere i vettori in colonna.
 - Per andare dalla base canonica a $D$: $\operatorname{Rep}_{\mathcal E,D}(\operatorname{id})=[D]^{-1}$.
 - Tra due basi qualsiasi si passa dalla canonica:
@@ -45,7 +45,7 @@ Un'alternativa che evita di calcolare l'inversa è ridurre con Gauss-Jordan la m
 >[!example]+ Esempio (dall'esame di gennaio)
 > $C=\left\langle\begin{pmatrix}-1\\4\end{pmatrix},\begin{pmatrix}-1\\1\end{pmatrix}\right\rangle$ e $D=\left\langle\begin{pmatrix}-3\\-1\end{pmatrix},\begin{pmatrix}-3\\2\end{pmatrix}\right\rangle$, calcolare $M_{C,D}(\operatorname{id})$.
 >
-> Si può fare vettore per vettore. Scrivo $(-1,4)=a(-3,-1)+b(-3,2)$: viene $-3a-3b=-1$ e $-a+2b=4$. Dalla prima $a+b=\frac13$, sostituendo $a=\frac13-b$ nella seconda si ha $3b=\frac{13}{3}$, quindi $b=\frac{13}{9}$ e $a=-\frac{10}{9}$. Per $(-1,1)$: $a+b=\frac13$ e $-a+2b=1$, da cui $b=\frac49$ e $a=-\frac19$.
+> Si può fare vettore per vettore. Si scrive $(-1,4)=a(-3,-1)+b(-3,2)$: viene $-3a-3b=-1$ e $-a+2b=4$. Dalla prima $a+b=\frac13$, sostituendo $a=\frac13-b$ nella seconda si ha $3b=\frac{13}{3}$, quindi $b=\frac{13}{9}$ e $a=-\frac{10}{9}$. Per $(-1,1)$: $a+b=\frac13$ e $-a+2b=1$, da cui $b=\frac49$ e $a=-\frac19$.
 >
 > Oppure con la formula. $[D]=\begin{pmatrix}-3&-3\\-1&2\end{pmatrix}$ ha determinante $-9$, quindi $[D]^{-1}=-\frac19\begin{pmatrix}2&3\\1&-3\end{pmatrix}$ e
 > $$
@@ -76,7 +76,7 @@ Da qui nasce la similitudine, vedi [[16 - Similitudine e diagonalizzazione]].
 
 >[!example]+ Esempio
 > $t(x,y)=(y,x)$ è la riflessione rispetto alla retta $y=x$, e nella base canonica ha matrice $T=\begin{pmatrix}0&1\\1&0\end{pmatrix}$.
-> Prendo come nuova base $\hat B=\left\langle\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\rangle$, quindi $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ e $P^{-1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}$.
+> Come nuova base si prende $\hat B=\left\langle\begin{pmatrix}1\\1\end{pmatrix},\begin{pmatrix}1\\-1\end{pmatrix}\right\rangle$, quindi $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ e $P^{-1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}$.
 > $$\hat T=P^{-1}TP=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}\begin{pmatrix}1&-1\\1&1\end{pmatrix}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$$
 >
 > Torna: la riflessione lascia fermo $(1,1)$ e ribalta $(1,-1)$.
