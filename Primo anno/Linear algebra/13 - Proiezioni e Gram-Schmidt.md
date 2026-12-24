@@ -97,7 +97,9 @@ Se la base di $M$ è ortogonale è più semplice: la proiezione è la somma dell
 > Il resto $\vec v-\operatorname{proj}_M(\vec v)=\left(-\frac43,\frac43,\frac43\right)$ è un multiplo di $(-1,1,1)$, che è perpendicolare al piano.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 49 e 50 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.VI.1: 1.6, 1.7, 1.9, 1.17, 1.19
 > - Three.VI.2: 2.11, 2.12, 2.13, 2.15, 2.19, 2.22
 > - Three.VI.3: 3.10, 3.11, 3.12, 3.13, 3.14, 3.21, 3.26, 3.27

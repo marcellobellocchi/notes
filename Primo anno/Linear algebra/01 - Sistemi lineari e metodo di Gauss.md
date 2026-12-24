@@ -259,15 +259,15 @@ Le affermazioni da ricordare, perché le domande d'esame girano intorno a queste
 - Usare la doppia precisione (16 cifre) aiuta, ma lo stesso problema si ripresenta alla diciassettesima cifra.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 1–11 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - One.I.1: 1.17, 1.19, 1.21, 1.22, 1.24, 1.27, 1.32, 1.35
 > - One.I.2: 2.15, 2.16, 2.17, 2.18, 2.21, 2.25, 2.27, 2.29
 > - One.I.3: 3.15, 3.17, 3.18, 3.20, 3.21, 3.24
 > - One.III.1: 1.8, 1.10, 1.12, 1.14, 1.15, 1.19
 > - One.III.2: 2.11, 2.14, 2.20, 2.21, 2.22, 2.24
 > - gli esercizi alla fine del Topic *Accuracy of Computations* (p. 75)
->
-> Poi gli esercizi 1-4 in [[20 - Esercizi tipo esame]]. Le soluzioni di quelli del libro sono nel volume *Answers to Exercises* che si scarica dal sito di Hefferon.
 
 ---
 

@@ -97,11 +97,11 @@ Quindi due matrici della stessa dimensione sono equivalenti se e solo se hanno l
 Da non confondere con la similitudine. Nell'equivalenza si possono scegliere basi diverse in partenza e in arrivo, e l'unica cosa che resta uguale è il rango. Nella similitudine ($P^{-1}TP$) la base è la stessa da tutte e due le parti, e restano uguali molte più cose (determinante, traccia, autovalori).
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 42–48 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.V.1: 1.7, 1.9, 1.10, 1.12, 1.17, 1.20, 1.21, 1.23, 1.24
 > - Three.V.2: 2.11, 2.13, 2.16, 2.17, 2.18, 2.19, 2.25
->
-> Poi l'esercizio 12 in [[20 - Esercizi tipo esame]].
 
 ---
 

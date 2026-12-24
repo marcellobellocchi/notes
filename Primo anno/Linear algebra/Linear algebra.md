@@ -59,7 +59,7 @@ Per il ripasso:
 ⭐ = gli argomenti che escono più spesso negli esercizi di calcolo.
 
 >[!todo] Come studiare
-> Una nota alla volta, e prima di passare alla successiva conviene fare gli esercizi indicati in fondo alla nota: quelli segnati con la X nel libro e quelli tipo esame della nota 20. Alla fine si ripassa con il formulario e si rifanno tutti gli esercizi tipo esame.
+> Una nota alla volta, e prima di passare alla successiva conviene fare gli esercizi indicati in fondo alla nota, che sono quelli tipo esame della nota 20. Sotto ci sono anche quelli del libro segnati con la X: sono più avanzati degli argomenti d'esame, perché molti sono dimostrazioni o sviluppi teorici mentre lo scritto è a risposta multipla, e servono solo per approfondire. Alla fine si ripassa con il formulario, si rifanno tutti gli esercizi tipo esame e si prova l'esame di gennaio 2026 a tempo.
 
 ## Come si collegano gli argomenti
 

@@ -118,11 +118,11 @@ Per capire se un vettore $\vec v$ sta nello span di certi vettori si imposta un 
 L'unione invece in generale non è un sottospazio: l'asse $x$ e l'asse $y$ lo sono, ma $(1,0)+(0,1)=(1,1)$ non sta nella loro unione. Il sottospazio più piccolo che li contiene tutti e due è la somma, vedi [[07 - Somma e somma diretta di sottospazi]].
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 14–16 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Two.I.1: 1.18, 1.19, 1.21, 1.22, 1.28, 1.29, 1.30, 1.37
 > - Two.I.2: 2.20, 2.21, 2.23, 2.26, 2.27, 2.28, 2.30, 2.45
->
-> Poi gli esercizi 6 e 7 in [[20 - Esercizi tipo esame]].
 
 ---
 

@@ -59,7 +59,9 @@ Con tre o più sottospazi però non basta controllare le intersezioni a coppie. 
 > - Ogni matrice quadrata si scrive come somma di una simmetrica e di un'antisimmetrica, $A=\frac{A+A^T}{2}+\frac{A-A^T}{2}$, e le due parti formano una somma diretta.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 25–27 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Two.III.4: 4.20, 4.21, 4.23, 4.25, 4.33, 4.34
 
 ---

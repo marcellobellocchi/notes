@@ -93,7 +93,9 @@ Da qui segue che due vettori sono perpendicolari (ortogonali) se e solo se il lo
 Per trovare un vettore perpendicolare a $(1,2,3)$ basta risolvere $x+2y+3z=0$, per esempio $(-2,1,0)$. Tutti i vettori perpendicolari a $(1,2,3)$ formano un piano che passa per l'origine.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 12 e 13 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - One.II.1: 1.1, 1.2, 1.3, 1.4, 1.7, 1.8
 > - One.II.2: 2.11, 2.12, 2.13, 2.16, 2.21, 2.22, 2.25, 2.38
 

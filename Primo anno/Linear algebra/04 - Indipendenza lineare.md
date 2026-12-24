@@ -85,10 +85,10 @@ Per $n$ vettori di $\mathbb R^n$ c'è anche la scorciatoia del determinante: son
 Gli altri due casi non si possono dire in generale: un pezzo di un insieme dipendente può essere sia dipendente sia indipendente, e lo stesso vale se si aggiungono vettori a un insieme indipendente.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
-> - Two.II.1: 1.21, 1.22, 1.24, 1.25, 1.28, 1.40, 1.44
+> Gli esercizi 17–19 in [[20 - Esercizi tipo esame]].
 >
-> Poi l'esercizio 5 in [[20 - Esercizi tipo esame]].
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
+> - Two.II.1: 1.21, 1.22, 1.24, 1.25, 1.28, 1.40, 1.44
 
 ---
 

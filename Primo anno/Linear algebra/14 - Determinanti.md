@@ -160,7 +160,9 @@ Per le $2\times2$ ritorna la formula $\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\e
 - matrici simili hanno lo stesso determinante
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 51–60 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Four.I.1: 1.1, 1.3, 1.4, 1.6, 1.7, 1.9, 1.15
 > - Four.I.2: 2.8, 2.9, 2.12, 2.13, 2.15, 2.18
 > - Four.I.3: 3.17, 3.18, 3.21, 3.22, 3.23, 3.29, 3.35
@@ -168,8 +170,6 @@ Per le $2\times2$ ritorna la formula $\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\e
 > - Four.II.1: 1.9, 1.10, 1.11, 1.12, 1.13, 1.21, 1.22, 1.24, 1.31
 > - Four.III.1: 1.11, 1.12, 1.14, 1.16, 1.17, 1.19, 1.20, 1.21, 1.22, 1.24
 > - gli esercizi alla fine del Topic *Cramer's Rule*
->
-> Poi gli esercizi 13 e 14 in [[20 - Esercizi tipo esame]].
 
 ---
 

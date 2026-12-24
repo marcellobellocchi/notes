@@ -119,11 +119,11 @@ Riassumendo con le dimensioni, per $h:V\to W$:
 - se $\dim V=\dim W$, iniettiva e suriettiva sono la stessa cosa
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 29–34 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.II.1: 1.18, 1.19, 1.20, 1.25, 1.26, 1.30, 1.31, 1.39
 > - Three.II.2: 2.21, 2.23, 2.24, 2.25, 2.26, 2.30, 2.31, 2.35, 2.39
->
-> Poi gli esercizi 10 e 11 in [[20 - Esercizi tipo esame]].
 
 ---
 

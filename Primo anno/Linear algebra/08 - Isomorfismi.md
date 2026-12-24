@@ -66,7 +66,9 @@ Un isomorfismo manda insiemi indipendenti in insiemi indipendenti, insiemi che g
 È per questo che tutti i conti su polinomi o matrici si possono fare in $\mathbb R^n$, passando alle coordinate. Per esempio $\mathcal P_3$, $\mathcal M_{2\times2}$ e $\mathbb R^4$ sono tutti isomorfi tra loro (dimensione 4), mentre $\mathbb R^2$ e $\mathbb R^3$ no, quindi nessuna funzione lineare da $\mathbb R^2$ a $\mathbb R^3$ può essere biunivoca.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> L'esercizio 28 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.I.1: 1.12, 1.13, 1.16, 1.17, 1.19, 1.21, 1.23, 1.33
 > - Three.I.2: 2.10, 2.12, 2.14, 2.15, 2.16, 2.20, 2.21, 2.27
 

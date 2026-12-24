@@ -143,10 +143,10 @@ In generale una matrice $n\times n$ è diagonalizzabile (sui complessi) se e sol
 - gli autovalori di $A^k$ sono i $\lambda^k$
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
-> - Five.II.3: 3.24, 3.27, 3.29, 3.31, 3.33, 3.34, 3.37, 3.38, 3.40, 3.41, 3.42
+> Gli esercizi 61, 62, 65 e 70–75 in [[20 - Esercizi tipo esame]].
 >
-> Poi gli esercizi 15, 16 e 17 in [[20 - Esercizi tipo esame]].
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
+> - Five.II.3: 3.24, 3.27, 3.29, 3.31, 3.33, 3.34, 3.37, 3.38, 3.40, 3.41, 3.42
 
 ---
 

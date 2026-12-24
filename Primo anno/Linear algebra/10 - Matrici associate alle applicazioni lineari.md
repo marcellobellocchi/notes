@@ -126,11 +126,11 @@ Un'applicazione non singolare (cioè un isomorfismo) è rappresentata da una mat
 Nucleo e immagine si possono calcolare direttamente dalla matrice. Il nucleo si trova risolvendo $H\vec c=\vec 0$: ogni soluzione $\vec c$ dà il vettore $c_1\vec\beta_1+\dots+c_n\vec\beta_n$ del nucleo. Lo spazio colonna di $H$ dà le coordinate (in base $D$) dei vettori dell'immagine. Con le basi canoniche il nucleo sono semplicemente le soluzioni di $H\vec x=\vec 0$ e l'immagine è lo spazio colonna.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 29 e 35–39 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.III.1: 1.13, 1.17, 1.19, 1.21, 1.22, 1.27, 1.30, 1.32, 1.34
 > - Three.III.2: 2.14, 2.15, 2.16, 2.19, 2.22, 2.26, 2.29
->
-> Poi gli esercizi 8, 9 e 10 in [[20 - Esercizi tipo esame]].
 
 ---
 

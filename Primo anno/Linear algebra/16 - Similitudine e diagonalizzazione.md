@@ -101,11 +101,11 @@ Il motivo per cui ci interessa diagonalizzare è questo:
 È quello che serve per i sistemi dinamici $\vec x(n+1)=A\vec x(n)$, vedi [[18 - Applicazioni - sistemi dinamici, grafi e cenni su Jordan]].
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 47 e 62–69 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Five.II.1: 1.7, 1.9, 1.10, 1.11, 1.13, 1.14, 1.20, 1.21
 > - Five.II.2: 2.6, 2.7, 2.8, 2.11, 2.14
->
-> Poi gli esercizi 16, 18 e 19 in [[20 - Esercizi tipo esame]].
 
 ---
 

@@ -87,9 +87,10 @@ Quindi nel sistema dinamico compaiono termini come $n\lambda^{n-1}$. La crescita
 La domanda dell'esame: la frase giusta era che se $A=PJP^{-1}$ allora $A^n=PJ^nP^{-1}$, e le potenze dei blocchi di Jordan portano fattori polinomiali in $n$ che influenzano il comportamento a lungo termine. Le altre due erano sbagliate: Jordan non elimina la crescita esponenziale (i $\lambda^n$ restano), e non rende tutte le matrici uguali a diagonali con autovettori perpendicolari.
 
 >[!todo]+ Esercizi
-> Dal libro: gli esercizi alla fine dei Topic *Markov Chains* (capitolo 3), *Linear Recurrences* e *Method of Powers* (capitolo 5).
+> Gli esercizi 76–82 in [[20 - Esercizi tipo esame]].
 >
-> Poi gli esercizi 20 e 21 in [[20 - Esercizi tipo esame]].
+> Dal libro, gli esercizi dei Topic. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
+> - *Markov Chains* (capitolo 3), *Linear Recurrences* e *Method of Powers* (capitolo 5)
 
 ---
 

@@ -98,7 +98,9 @@ Andando avanti nel corso se ne aggiungono altre, sempre equivalenti a queste:
 - 0 non è un autovalore di $A$ ([[17 - Autovalori e autovettori]])
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 23 e 24 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Two.III.3: 3.17, 3.18, 3.19, 3.20, 3.21, 3.23, 3.26, 3.29, 3.32, 3.34, 3.39
 
 ---

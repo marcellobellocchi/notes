@@ -99,7 +99,9 @@ Il quarto punto è comodo: con il numero giusto di vettori basta controllare una
 In generale, la dimensione dello spazio delle soluzioni di un sistema omogeneo è il numero di variabili libere.
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 20–22 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Two.III.1: 1.20, 1.21, 1.22, 1.26, 1.27, 1.30, 1.31, 1.34, 1.36, 1.37
 > - Two.III.2: 2.15, 2.17, 2.20, 2.21, 2.25, 2.28, 2.37
 

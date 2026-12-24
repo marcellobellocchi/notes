@@ -128,13 +128,13 @@ In pratica si affianca l'identità e si riduce: $(H\,|\,I)\longrightarrow(I\,|\,
 C'è anche un altro modo, con la matrice aggiunta: $H^{-1}=\frac{1}{\det H}\operatorname{adj}(H)$, che si trova in [[14 - Determinanti]].
 
 >[!todo]+ Esercizi
-> Dal libro, quelli segnati con la X:
+> Gli esercizi 40, 41, 51 e 52 in [[20 - Esercizi tipo esame]].
+>
+> Dal libro, quelli segnati con la X. Sono più avanzati degli argomenti d'esame (molti sono dimostrazioni o sviluppi teorici) e servono per approfondire, dopo quelli della nota 20. Le soluzioni sono nel volume *Answers to Exercises*, che si scarica dal sito di Hefferon.
 > - Three.IV.1: 1.8, 1.11, 1.13, 1.14, 1.17, 1.18
 > - Three.IV.2: 2.14, 2.15, 2.17, 2.18, 2.19, 2.21, 2.26, 2.28, 2.34
 > - Three.IV.3: 3.24, 3.25, 3.28, 3.31, 3.34, 3.38, 3.41, 3.44
 > - Three.IV.4: 4.13, 4.14, 4.15, 4.16, 4.18, 4.26, 4.28, 4.29, 4.34
->
-> Poi l'esercizio 14 in [[20 - Esercizi tipo esame]].
 
 ---
 

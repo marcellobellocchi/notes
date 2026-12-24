@@ -65,7 +65,7 @@ Tutto quello che si è fatto finora funziona allo stesso modo se gli scalari son
 Serve perché una matrice reale può non avere autovalori reali. La rotazione di $90°$ in $\mathbb R^2$, $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, non lascia ferma nessuna direzione: il suo polinomio caratteristico è $x^2+1$, che ha come radici $\pm i$. Lavorando sui complessi invece gli autovalori ci sono sempre.
 
 >[!todo]+ Esercizi
-> In questa sezione il libro non segna esercizi con la X. Conviene ripassare il calcolo delle radici di polinomi di secondo grado, anche con discriminante negativo, e le operazioni tra numeri complessi, perché servono per gli autovalori.
+> Conviene ripassare il calcolo delle radici di polinomi di secondo grado, anche con discriminante negativo, e le operazioni tra numeri complessi, perché servono per gli autovalori. Poi l'esercizio 61 in [[20 - Esercizi tipo esame]].
 
 ---
 
